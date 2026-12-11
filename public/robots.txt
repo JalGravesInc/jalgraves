@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nautoriouscharters.com/sitemap.xml
+Sitemap: https://jalgraves.com/sitemap.xml

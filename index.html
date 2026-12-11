@@ -2,17 +2,187 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Luxury Aquila power catamaran charters in Miami, the Florida Keys, the Bahamas, and Florida’s Gulf Coast. Private day charters and multi-destination experiences."
-    />
-    <meta name="theme-color" content="#0077b6" />
-    <title>Nautorious Charters</title>
+    <meta name="theme-color" content="#0b1425" />
+    <title>Jonny Graves | Résumé</title>
+    <meta name="description" content="Jonny Graves is a software engineer specializing in platform engineering, distributed systems, and cloud infrastructure." />
+    <link rel="canonical" href="https://jalgraves.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jonny Graves | Résumé" />
+    <meta property="og:description" content="Jonny Graves is a software engineer specializing in platform engineering, distributed systems, and cloud infrastructure." />
+    <meta property="og:url" content="https://jalgraves.com/" />
+    <meta property="og:image" content="https://jalgraves.com/images/welcome-jalgraves-landscape.png" />
+    <link rel="stylesheet" href="/src/index.css" />
   </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body id="top">
+    <a class="skip-link" href="#resume">Skip to résumé</a>
+    <header class="site-header">
+      <div class="shell nav-row">
+        <a class="brand" href="/" aria-label="jalgraves.com homepage"><span aria-hidden="true">JG</span> jalgraves.com</a>
+        <nav aria-label="Main navigation">
+          <a href="#resume">Résumé</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="shell">
+      <div class="hero">
+        <img src="/images/jalgraves-hero-header.png" width="1536" height="1024"
+          fetchpriority="high"
+          alt="Welcome to Jalgraves. A retro illustration of an AWS sunset over a Kubernetes sea, with the infrastructure tools depicted as planes, ships, and submarines." />
+      </div>
+
+      <section class="intro" id="resume" aria-labelledby="name">
+        <div>
+          <p class="eyebrow">Software engineer · Platform &amp; distributed systems</p>
+          <h1 id="name">Jonny Graves</h1>
+          <p class="lead">I’m a software and infrastructure engineer with 14+ years of experience designing, automating, and operating highly available production systems. I use AWS, Kubernetes, and Terraform to modernize cloud platforms, scale microservices, build self-service developer tools, and improve reliability while reducing costs.</p>
+        </div>
+        <a class="button" href="https://github.com/jalgraves">View GitHub <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="resume-section" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <div class="experience">
+          <article>
+            <p class="dates">Jun 2021 – Sep 2026</p>
+            <div>
+              <h3>Senior DevOps Engineer · HqO</h3>
+              <ul class="highlights">
+                <li>Administered the AWS organization and built infrastructure for every environment in Terraform, including VPC networking, RDS, EKS, and IAM. Implemented account guardrails and compliance as code with AWS Config, GuardDuty, Security Hub, and centralized CloudTrail logging.</li>
+                <li>Established Terraform as the shared automation layer across cloud infrastructure and SaaS platforms. Designed workspaces and remote state to automate dependencies and data flow between providers.</li>
+                <li>Helped scale the platform from 25 to 100+ microservices with self-service provisioning in Backstage. Built isolated, on-demand Kubernetes development environments with Backstage and DevSpace.</li>
+                <li>Managed Kubernetes clusters, including RBAC and resource configuration. Implemented Istio for ingress and service-mesh security and managed application deployments with Argo CD.</li>
+                <li>Saved approximately $120K annually by moving secrets management from Vault and Envconsul to AWS Secrets Manager, $72K by migrating Kafka to Amazon MSK, and $36K by running Snowflake connectors on EKS.</li>
+                <li>Improved workload resilience to run production workloads on AWS Spot Instances and reduce compute costs.</li>
+                <li>Built Python and Argo Workflows pipelines to transform Kafka change data and load it into Snowflake. Automated hourly database backups to S3 and Google Cloud, sanitized data sync to development, and pre-seeded database images for local use.</li>
+                <li>Deployed Tailscale subnet routers and exit nodes to give developers and remote CI workloads secure access to private cloud resources.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <p class="dates">May 2019 – Jun 2021</p>
+            <div>
+              <h3>DevOps Engineer · Wanderu</h3>
+              <ul class="highlights">
+                <li>Led the migration from Docker Swarm on EC2 to six Kubernetes clusters, cutting AWS EC2 costs by thousands of dollars per month.</li>
+                <li>Implemented Istio ingress, secured service-to-service traffic, and added canary deployment support.</li>
+                <li>Built self-service testing environments with Kubernetes and Helm and unified build, test, and deployment in commit-driven Jenkins pipelines.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <p class="dates">Oct 2017 – Mar 2019</p>
+            <div>
+              <h3>Software Engineer in Test · Oracle</h3>
+              <ul class="highlights">
+                <li>Built an end-to-end API and UI testing platform with Python, Docker, and Selenium WebDriver. Integrated telemetry with Graphite, Elastic Stack, Slack, and PagerDuty for SLA measurement, monitoring, and outage alerts.</li>
+                <li>Deployed to production daily and maintained code quality through pull-request reviews and collaborative test design.</li>
+                <li>Built a Python and Docker Slack bot for triggering Jenkins jobs, changing job availability, and checking build status.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <p class="dates">May 2016 – Oct 2017</p>
+            <div>
+              <h3>Network Operations DevOps Engineer · Oracle</h3>
+              <ul class="highlights">
+                <li>Built Python and Docker automation that let engineers deploy traffic filters and modify BGP announcements across global data centers from Slack.</li>
+                <li>Implemented shared application monitoring with Elastic Stack, Sensu, and Graphite. Used Ansible to deploy global probes for customer-facing DNS performance and latency.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <p class="dates">Jun 2014 – May 2016</p>
+            <div>
+              <h3>Senior NOC Administrator · Dyn</h3>
+              <ul class="highlights">
+                <li>Operated Linux and FreeBSD infrastructure for Dyn’s global DNS platform. Mitigated DDoS attacks using packet captures and production telemetry, and coordinated service shutdowns and BGP changes during data-center maintenance.</li>
+                <li>Provisioned hundreds of servers with Ansible and Chef to expand DNS capacity. Automated enterprise customer migrations with Bash and Python.</li>
+              </ul>
+            </div>
+          </article>
+          <article>
+            <p class="dates">Sep 2012 – Jun 2014</p>
+            <div>
+              <h3>Technical Support Specialist · Dyn</h3>
+              <p>Supported self-service customers with DNS resolution and delegation, domain registration, email delivery, and remote access.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-section" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical skills</h2>
+        <dl class="skills">
+          <div>
+            <dt>Cloud &amp; infrastructure</dt>
+            <dd>AWS, GCP, Terraform, Packer, Vault, Kubernetes, EKS, Docker, Ansible, Chef, Okta</dd>
+          </div>
+          <div>
+            <dt>Systems &amp; networking</dt>
+            <dd>Linux, FreeBSD, DNS, BGP, VPC, Tailscale, load balancing, Istio, service mesh</dd>
+          </div>
+          <div>
+            <dt>Languages &amp; automation</dt>
+            <dd>Python, Bash, Terraform/HCL, TypeScript</dd>
+          </div>
+          <div>
+            <dt>CI/CD &amp; developer tooling</dt>
+            <dd>Jenkins, CircleCI, Argo CD, Argo Workflows, Backstage, DevSpace, Claude, Hermes</dd>
+          </div>
+          <div>
+            <dt>Distributed systems &amp; data</dt>
+            <dd>Kafka, Snowflake, MySQL, Neo4j, PostgreSQL, change data capture (CDC), Debezium, OpenSearch</dd>
+          </div>
+          <div>
+            <dt>Observability</dt>
+            <dd>Prometheus, Grafana, Graphite, Elastic Stack, Datadog, CloudWatch, PagerDuty</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="resume-section" aria-labelledby="certifications-heading">
+        <h2 id="certifications-heading">Certifications &amp; training</h2>
+        <p class="issuer">The Linux Foundation</p>
+        <ul class="certifications">
+          <li>Certified Kubernetes Administrator (CKA)</li>
+          <li>Certified Kubernetes Application Developer (CKAD)</li>
+          <li>Kubernetes for Developers (LFD259)</li>
+        </ul>
+      </section>
+
+      <section class="resume-section" id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="projects">
+          <article>
+            <h3><a href="https://github.com/jalgraves/terraform-aws-eks">Terraform AWS EKS <span aria-hidden="true">↗</span></a></h3>
+            <p>Terraform infrastructure for running Kubernetes on Amazon EKS.</p>
+          </article>
+          <article>
+            <h3><a href="https://github.com/jalgraves/terraform-aws-cloudfront-cdn">Terraform AWS CloudFront CDN <span aria-hidden="true">↗</span></a></h3>
+            <p>Terraform infrastructure for serving content through Amazon CloudFront.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="resume-section" id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <ul class="contact-links">
+          <li><a href="mailto:jalgraves@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/jonny-graves/">LinkedIn</a></li>
+          <li><a href="https://github.com/jalgraves">GitHub</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-row">
+        <span>Jonny Graves</span>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
   </body>
 </html>
